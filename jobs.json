@@ -1,7 +1,15 @@
 {
-  "updated": "2026-11-27T17:20:53.982983+00:00",
-  "count": 151,
+  "updated": "2026-11-28T16:03:24.326882+00:00",
+  "count": 144,
   "jobs": [
+    {
+      "title": "Assistant Professor, Psychology",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179628267",
+      "description": "Mount Royal University (Calgary, AB, Canada)",
+      "source": "HigherEdJobs",
+      "location": "Canada",
+      "score": 4
+    },
     {
       "title": "Assistant/Associate Professor of Theology (Position Two)",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179610209",
@@ -62,14 +70,6 @@
       "title": "AY 26/27 Distinguished Professorship in Developmental Science",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179613169",
       "description": "University of Notre Dame (Notre Dame, IN)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Adjunct Assistant Professor of Psychology",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179599703",
-      "description": "Lane College (Jackson, TN)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -251,14 +251,6 @@
       "score": 2
     },
     {
-      "title": "Assistant Professor of Psychology - Behavioral Neuroscience",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179600231",
-      "description": "Westmont College (Santa Barbara, CA)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
       "title": "Assistant Professor of Psychology - Biopsychology",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179624048",
       "description": "Colorado Mesa University (Grand Junction, CO)",
@@ -374,14 +366,6 @@
       "title": "Assistant Professor, Health Psychology (# JPF10335)",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179626008",
       "description": "University of California, Irvine (Irvine, CA)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Assistant Professor, Psychology",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179606281",
-      "description": "Contra Costa Community College District (Martinez, CA)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -598,14 +582,6 @@
       "title": "Clinical Instructor - Clinical Professor",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179619291",
       "description": "University of Michigan (Ann Arbor, MI)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Clinical Neuropsychologist - Associate or Full Professor",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179599905",
-      "description": "University of Virginia (Charlottesville, VA)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -867,22 +843,6 @@
       "score": 2
     },
     {
-      "title": "Postdoctoral Associate, Jewish Philosophy",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179599502",
-      "description": "Cornell University (Ithaca, NY)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Postdoctoral Associate, Jewish Studies Program",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179599501",
-      "description": "Cornell University (Ithaca, NY)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
       "title": "Postdoctoral Fellow",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179615439",
       "description": "Augusta University (Augusta, GA)",
@@ -1099,25 +1059,9 @@
       "score": 2
     },
     {
-      "title": "Research Scientist",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179620486",
-      "description": "Howard University (Washington, DC)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
       "title": "SAFE - AI Postdoc",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179613851",
       "description": "University of Utah (Salt Lake City, UT)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Staff Research Scientist - (Research Professional 6) (# 376767)",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179599620",
-      "description": "University of Minnesota (Twin Cities, MN)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
