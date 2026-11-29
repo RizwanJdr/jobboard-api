@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-11-28 16:04 UTC  
-**Total Positions:** 144
+**Last Updated:** 2026-11-29 16:07 UTC  
+**Total Positions:** 140
 
 ---
 
@@ -10,8 +10,8 @@
 | Muslim-Friendly Score | Count |
 |-----------------------|-------|
 | ★★★★☆ | 3 |
-| ★★★☆☆ | 4 |
-| ★★☆☆☆ | 137 |
+| ★★★☆☆ | 3 |
+| ★★☆☆☆ | 134 |
 
 ---
 
@@ -26,7 +26,7 @@
 - **[Instructional Professor of Psychology in MAPSS (Open Rank)](https://www.higheredjobs.com/details.cfm?JobCode=179621176)**  
   📍 Chicago | 🔗 HigherEdJobs
 
-## ★★★☆☆ Moderate Communities (4)
+## ★★★☆☆ Moderate Communities (3)
 
 - **[Assistant Professor in Clinical Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179610637)**  
   📍 Melbourne | 🔗 HigherEdJobs
@@ -34,13 +34,10 @@
 - **[Associate Professor/Professor and Director, Northeastern University Bi](https://www.higheredjobs.com/details.cfm?JobCode=179624523)**  
   📍 Boston | 🔗 HigherEdJobs
 
-- **[Associate or Full Professor of Counseling Psychology, Wheelock College](https://www.higheredjobs.com/details.cfm?JobCode=179600559)**  
-  📍 Boston | 🔗 HigherEdJobs
-
 - **[Postdoctoral Research Associate](https://www.higheredjobs.com/details.cfm?JobCode=179624528)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (137)
+## ★★☆☆☆ Other Locations (134)
 
 - **[ASSISTANT PROFESSOR PSYCHOLOGY (Tenure-Track)](https://www.higheredjobs.com/details.cfm?JobCode=179622105)**  
   📍 Unknown | 🔗 HigherEdJobs
@@ -93,9 +90,6 @@
 - **[Assistant Professor in the Department of Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179617495)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor of Applied Behavior Analysis - Department of Psych](https://www.higheredjobs.com/details.cfm?JobCode=179601802)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
 - **[Assistant Professor of Clinical Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179608997)**  
   📍 Unknown | 🔗 HigherEdJobs
 
@@ -132,7 +126,10 @@
 - **[Assistant Professor of Psychology or Human Services (Tenure Track)](https://www.higheredjobs.com/details.cfm?JobCode=179615832)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-*...and 107 more positions*
+- **[Assistant Professor of Religion](https://www.higheredjobs.com/details.cfm?JobCode=179614776)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+*...and 104 more positions*
 
 ---
 
