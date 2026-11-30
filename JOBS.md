@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-11-29 16:07 UTC  
-**Total Positions:** 140
+**Last Updated:** 2026-11-30 20:05 UTC  
+**Total Positions:** 137
 
 ---
 
@@ -11,7 +11,7 @@
 |-----------------------|-------|
 | ★★★★☆ | 3 |
 | ★★★☆☆ | 3 |
-| ★★☆☆☆ | 134 |
+| ★★☆☆☆ | 131 |
 
 ---
 
@@ -37,7 +37,7 @@
 - **[Postdoctoral Research Associate](https://www.higheredjobs.com/details.cfm?JobCode=179624528)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (134)
+## ★★☆☆☆ Other Locations (131)
 
 - **[ASSISTANT PROFESSOR PSYCHOLOGY (Tenure-Track)](https://www.higheredjobs.com/details.cfm?JobCode=179622105)**  
   📍 Unknown | 🔗 HigherEdJobs
@@ -69,9 +69,6 @@
 - **[Assistant Professor](https://www.higheredjobs.com/details.cfm?JobCode=179627848)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor - Psychology (Tenure-track)](https://www.higheredjobs.com/details.cfm?JobCode=179602958)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
 - **[Assistant Professor Psychological Science](https://www.higheredjobs.com/details.cfm?JobCode=179604072)**  
   📍 Unknown | 🔗 HigherEdJobs
 
@@ -99,7 +96,7 @@
 - **[Assistant Professor of Jewish Studies and Director of the Arnold Cente](https://www.higheredjobs.com/details.cfm?JobCode=179619298)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor of Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179626028)**  
+- **[Assistant Professor of Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179628226)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Assistant Professor of Psychology (Applied)](https://www.higheredjobs.com/details.cfm?JobCode=179621155)**  
@@ -129,7 +126,10 @@
 - **[Assistant Professor of Religion](https://www.higheredjobs.com/details.cfm?JobCode=179614776)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-*...and 104 more positions*
+- **[Assistant Professor of the Practice of American Jewish Studies](https://www.higheredjobs.com/details.cfm?JobCode=179609446)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+*...and 101 more positions*
 
 ---
 
