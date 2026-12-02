@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-11-30 20:05 UTC  
-**Total Positions:** 137
+**Last Updated:** 2026-12-02 04:13 UTC  
+**Total Positions:** 132
 
 ---
 
@@ -11,14 +11,14 @@
 |-----------------------|-------|
 | ★★★★☆ | 3 |
 | ★★★☆☆ | 3 |
-| ★★☆☆☆ | 131 |
+| ★★☆☆☆ | 126 |
 
 ---
 
 ## ★★★★☆ Large Muslim Communities (3)
 
-- **[Assistant Professor, Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179628267)**  
-  📍 Canada | 🔗 HigherEdJobs
+- **[Assistant Professor in Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179628625)**  
+  📍 London | 🔗 HigherEdJobs
 
 - **[Assistant/Associate Professor of Theology (Position Two)](https://www.higheredjobs.com/details.cfm?JobCode=179610209)**  
   📍 Chicago | 🔗 HigherEdJobs
@@ -37,7 +37,7 @@
 - **[Postdoctoral Research Associate](https://www.higheredjobs.com/details.cfm?JobCode=179624528)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (131)
+## ★★☆☆☆ Other Locations (126)
 
 - **[ASSISTANT PROFESSOR PSYCHOLOGY (Tenure-Track)](https://www.higheredjobs.com/details.cfm?JobCode=179622105)**  
   📍 Unknown | 🔗 HigherEdJobs
@@ -69,7 +69,10 @@
 - **[Assistant Professor](https://www.higheredjobs.com/details.cfm?JobCode=179627848)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor Psychological Science](https://www.higheredjobs.com/details.cfm?JobCode=179604072)**  
+- **[Assistant Professor (Tenure Track)](https://www.higheredjobs.com/details.cfm?JobCode=179628471)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+- **[Assistant Professor - Child & Adolescent Psychiatry (# 377289)](https://www.higheredjobs.com/details.cfm?JobCode=179626501)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Assistant Professor Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179621744)**  
@@ -96,7 +99,7 @@
 - **[Assistant Professor of Jewish Studies and Director of the Arnold Cente](https://www.higheredjobs.com/details.cfm?JobCode=179619298)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor of Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179628226)**  
+- **[Assistant Professor of Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179628656)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Assistant Professor of Psychology (Applied)](https://www.higheredjobs.com/details.cfm?JobCode=179621155)**  
@@ -114,9 +117,6 @@
 - **[Assistant Professor of Psychology - Tenure Track](https://www.higheredjobs.com/details.cfm?JobCode=179604382)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor of Psychology -- Tenure Track](https://www.higheredjobs.com/details.cfm?JobCode=179592277)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
 - **[Assistant Professor of Psychology and Neuroscience (Clinical)](https://www.higheredjobs.com/details.cfm?JobCode=179613403)**  
   📍 Unknown | 🔗 HigherEdJobs
 
@@ -129,7 +129,7 @@
 - **[Assistant Professor of the Practice of American Jewish Studies](https://www.higheredjobs.com/details.cfm?JobCode=179609446)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-*...and 101 more positions*
+*...and 96 more positions*
 
 ---
 

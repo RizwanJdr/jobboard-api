@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-30T20:04:44.929927+00:00",
-  "count": 137,
+  "updated": "2026-12-02T04:12:04.465260+00:00",
+  "count": 132,
   "jobs": [
     {
-      "title": "Assistant Professor, Psychology",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179628267",
-      "description": "Mount Royal University (Calgary, AB, Canada)",
+      "title": "Assistant Professor in Psychology",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179628625",
+      "description": "Colby-Sawyer College (New London, NH)",
       "source": "HigherEdJobs",
-      "location": "Canada",
+      "location": "London",
       "score": 4
     },
     {
@@ -131,9 +131,17 @@
       "score": 2
     },
     {
-      "title": "Assistant Professor Psychological Science",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179604072",
-      "description": "University of North Georgia (Dahlonega, GA)",
+      "title": "Assistant Professor (Tenure Track)",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179628471",
+      "description": "University of South Alabama (Mobile, AL)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
+      "title": "Assistant Professor - Child & Adolescent Psychiatry (# 377289)",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179626501",
+      "description": "University of Minnesota (Twin Cities, MN)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -204,8 +212,8 @@
     },
     {
       "title": "Assistant Professor of Psychology",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179628226",
-      "description": "Ferris State University (Big Rapids, MI)",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179628656",
+      "description": "University of Central Arkansas (Conway, AR)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -246,14 +254,6 @@
       "title": "Assistant Professor of Psychology - Tenure Track",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179604382",
       "description": "University of Montevallo (Montevallo, AL)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Assistant Professor of Psychology -- Tenure Track",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179592277",
-      "description": "Drury University (Springfield, MO)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -347,6 +347,14 @@
       "score": 2
     },
     {
+      "title": "Assistant Professor, Psychology",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179628343",
+      "description": "University of Houston-Clear Lake (Houston, TX)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
       "title": "Assistant Professor-Psychology",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179616147",
       "description": "Bowling Green State University (Bowling Green, OH)",
@@ -395,14 +403,6 @@
       "score": 2
     },
     {
-      "title": "Assistant or Associate Professor (HS Clin, Adjunct, Clin X) Integrated Behavioral Health",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179604210",
-      "description": "University of California, San Diego (San Diego, CA)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
       "title": "Assistant or Associate Professor of Psychology (Statistics and Research)",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179620985",
       "description": "Judson University (Elgin, IL)",
@@ -430,14 +430,6 @@
       "title": "Assistant/Associate Professor in Psychology",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179627459",
       "description": "Al Akhawayn University in Ifrane (Ifrane, Morocco)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Assistant/Associate Professor in Psychology/Leadership (tenure-track) Multiple Positions",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179603465",
-      "description": "Virginia Military Institute (Lexington, VA)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -478,14 +470,6 @@
       "title": "Associate Professor, Psychology",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179619621",
       "description": "Seattle University (Seattle, WA)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Associate or Full Professor and Chair of the Department of Psychology Communication",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179604145",
-      "description": "Texas A M International University (Laredo, TX)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -534,14 +518,6 @@
       "title": "Clinical Assistant Professor of Psychology",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179610399",
       "description": "University of Evansville (Evansville, IN)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Clinical Assistant or Associate Professor of Clinical Psychology",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179603086",
-      "description": "University of Idaho (Moscow, ID)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -667,14 +643,6 @@
       "score": 2
     },
     {
-      "title": "Lecturer (Part-Time) - College for Health, Community and Policy (HCAP), Psychology",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179604711",
-      "description": "University of Texas at San Antonio (San Antonio, TX)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
       "title": "Lecturer in Clinical or Counseling Psychology",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179601405",
       "description": "The University of Alabama in Huntsville (Huntsville, AL)",
@@ -699,6 +667,14 @@
       "score": 2
     },
     {
+      "title": "Lecturer of Psychology/Practicum and Internship Coordinator",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179622557",
+      "description": "Purdue University Northwest (Hammond, IN)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
       "title": "Lecturer of Religion",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179622401",
       "description": "Georgetown College (Georgetown, KY)",
@@ -710,14 +686,6 @@
       "title": "Lecturer, Psychology",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179606459",
       "description": "Columbus State Community College (Columbus, OH)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Lecturer, Religious Studies and Classics (Career-Track)",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179603210",
-      "description": "The University of Arizona (Tucson, AZ)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -1054,14 +1022,6 @@
       "title": "Tenure Track Assistant Professors in Industrial-Organizational Psychology People Analytics and Workforce Sciences",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179611955",
       "description": "Georgia Institute of Technology (Atlanta, GA)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Tenure-Track Assistant Professor of Psychology",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179603787",
-      "description": "University of Evansville (Evansville, IN)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
