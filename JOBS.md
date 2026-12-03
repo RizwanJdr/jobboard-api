@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-02 04:13 UTC  
-**Total Positions:** 132
+**Last Updated:** 2026-12-03 08:51 UTC  
+**Total Positions:** 137
 
 ---
 
@@ -9,13 +9,19 @@
 
 | Muslim-Friendly Score | Count |
 |-----------------------|-------|
-| ★★★★☆ | 3 |
-| ★★★☆☆ | 3 |
-| ★★☆☆☆ | 126 |
+| ★★★★☆ | 5 |
+| ★★★☆☆ | 4 |
+| ★★☆☆☆ | 128 |
 
 ---
 
-## ★★★★☆ Large Muslim Communities (3)
+## ★★★★☆ Large Muslim Communities (5)
+
+- **[Adjunct Part Time Lecturer - Department of Applied Psychology - New Yo](https://www.higheredjobs.com/details.cfm?JobCode=179629665)**  
+  📍 New York | 🔗 HigherEdJobs
+
+- **[Assistant Professor - Psychology (Tenure-Track)](https://www.higheredjobs.com/details.cfm?JobCode=179629798)**  
+  📍 New York | 🔗 HigherEdJobs
 
 - **[Assistant Professor in Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179628625)**  
   📍 London | 🔗 HigherEdJobs
@@ -26,7 +32,10 @@
 - **[Instructional Professor of Psychology in MAPSS (Open Rank)](https://www.higheredjobs.com/details.cfm?JobCode=179621176)**  
   📍 Chicago | 🔗 HigherEdJobs
 
-## ★★★☆☆ Moderate Communities (3)
+## ★★★☆☆ Moderate Communities (4)
+
+- **[Assistant Professor Clinical Psychology-Clinical Assessment](https://www.higheredjobs.com/details.cfm?JobCode=179628918)**  
+  📍 Melbourne | 🔗 HigherEdJobs
 
 - **[Assistant Professor in Clinical Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179610637)**  
   📍 Melbourne | 🔗 HigherEdJobs
@@ -37,7 +46,7 @@
 - **[Postdoctoral Research Associate](https://www.higheredjobs.com/details.cfm?JobCode=179624528)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (126)
+## ★★☆☆☆ Other Locations (128)
 
 - **[ASSISTANT PROFESSOR PSYCHOLOGY (Tenure-Track)](https://www.higheredjobs.com/details.cfm?JobCode=179622105)**  
   📍 Unknown | 🔗 HigherEdJobs
@@ -129,7 +138,7 @@
 - **[Assistant Professor of the Practice of American Jewish Studies](https://www.higheredjobs.com/details.cfm?JobCode=179609446)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-*...and 96 more positions*
+*...and 98 more positions*
 
 ---
 
