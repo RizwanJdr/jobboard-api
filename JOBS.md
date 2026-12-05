@@ -1,6 +1,6 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-04 15:46 UTC  
+**Last Updated:** 2026-12-05 16:15 UTC  
 **Total Positions:** 149
 
 ---
@@ -90,12 +90,6 @@
 - **[Assistant Clinical Professor, Psychological Sciences](https://www.higheredjobs.com/details.cfm?JobCode=179622287)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Clinical Professor/Assistant Clinical Lecturer](https://www.higheredjobs.com/details.cfm?JobCode=179607907)**  
-  📍 Oxford | 🔗 HigherEdJobs
-
-- **[Assistant Director of Health Curriculum Advising and Lecturer](https://www.higheredjobs.com/details.cfm?JobCode=179607490)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
 - **[Assistant Professor](https://www.higheredjobs.com/details.cfm?JobCode=179627848)**  
   📍 Unknown | 🔗 HigherEdJobs
 
@@ -157,6 +151,12 @@
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Assistant Professor of Psychology or Human Services (Tenure Track)](https://www.higheredjobs.com/details.cfm?JobCode=179615832)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+- **[Assistant Professor of Religion](https://www.higheredjobs.com/details.cfm?JobCode=179614776)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+- **[Assistant Professor of the Practice of American Jewish Studies](https://www.higheredjobs.com/details.cfm?JobCode=179609446)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 *...and 103 more positions*
