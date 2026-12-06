@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-05 16:15 UTC  
-**Total Positions:** 149
+**Last Updated:** 2026-12-06 16:15 UTC  
+**Total Positions:** 146
 
 ---
 
@@ -11,7 +11,7 @@
 |-----------------------|-------|
 | ★★★★☆ | 12 |
 | ★★★☆☆ | 4 |
-| ★★☆☆☆ | 133 |
+| ★★☆☆☆ | 130 |
 
 ---
 
@@ -67,7 +67,7 @@
 - **[Postdoctoral Research Associate](https://www.higheredjobs.com/details.cfm?JobCode=179624528)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (133)
+## ★★☆☆☆ Other Locations (130)
 
 - **[ASSISTANT PROFESSOR PSYCHOLOGY (Tenure-Track)](https://www.higheredjobs.com/details.cfm?JobCode=179622105)**  
   📍 Unknown | 🔗 HigherEdJobs
@@ -114,9 +114,6 @@
 - **[Assistant Professor in Counseling Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179601400)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor in Psychology, Tenure Track, Fall 2027](https://www.higheredjobs.com/details.cfm?JobCode=179608560)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
 - **[Assistant Professor in Sport Psychology (9 Month Salary)](https://www.higheredjobs.com/details.cfm?JobCode=179613307)**  
   📍 Unknown | 🔗 HigherEdJobs
 
@@ -156,10 +153,13 @@
 - **[Assistant Professor of Religion](https://www.higheredjobs.com/details.cfm?JobCode=179614776)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor of the Practice of American Jewish Studies](https://www.higheredjobs.com/details.cfm?JobCode=179609446)**  
+- **[Assistant Professor – Theology (Fall 2027)](https://www.higheredjobs.com/details.cfm?JobCode=179627308)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-*...and 103 more positions*
+- **[Assistant Professor, Academic Clinician, Feeding Center-CHOP](https://www.higheredjobs.com/details.cfm?JobCode=179623401)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+*...and 100 more positions*
 
 ---
 
