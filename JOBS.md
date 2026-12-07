@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-06 16:15 UTC  
-**Total Positions:** 146
+**Last Updated:** 2026-12-07 20:40 UTC  
+**Total Positions:** 140
 
 ---
 
@@ -9,13 +9,13 @@
 
 | Muslim-Friendly Score | Count |
 |-----------------------|-------|
-| ★★★★☆ | 12 |
-| ★★★☆☆ | 4 |
-| ★★☆☆☆ | 130 |
+| ★★★★☆ | 11 |
+| ★★★☆☆ | 3 |
+| ★★☆☆☆ | 126 |
 
 ---
 
-## ★★★★☆ Large Muslim Communities (12)
+## ★★★★☆ Large Muslim Communities (11)
 
 - **[Adjunct Part Time Lecturer - Department of Applied Psychology - New Yo](https://www.higheredjobs.com/details.cfm?JobCode=179629665)**  
   📍 New York | 🔗 HigherEdJobs
@@ -41,9 +41,6 @@
 - **[Assistant Professor of Theology](https://www.higheredjobs.com/details.cfm?JobCode=179632268)**  
   📍 Chicago | 🔗 HigherEdJobs
 
-- **[Assistant/Associate Professor of Theology (Position Two)](https://www.higheredjobs.com/details.cfm?JobCode=179610209)**  
-  📍 Chicago | 🔗 HigherEdJobs
-
 - **[Instructional Professor of Psychology in MAPSS (Open Rank)](https://www.higheredjobs.com/details.cfm?JobCode=179621176)**  
   📍 Chicago | 🔗 HigherEdJobs
 
@@ -53,12 +50,9 @@
 - **[Professor of Biblical and Systematic Theology](https://www.higheredjobs.com/details.cfm?JobCode=179632288)**  
   📍 Chicago | 🔗 HigherEdJobs
 
-## ★★★☆☆ Moderate Communities (4)
+## ★★★☆☆ Moderate Communities (3)
 
 - **[Assistant Professor Clinical Psychology-Clinical Assessment](https://www.higheredjobs.com/details.cfm?JobCode=179628918)**  
-  📍 Melbourne | 🔗 HigherEdJobs
-
-- **[Assistant Professor in Clinical Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179610637)**  
   📍 Melbourne | 🔗 HigherEdJobs
 
 - **[Associate Professor/Professor and Director, Northeastern University Bi](https://www.higheredjobs.com/details.cfm?JobCode=179624523)**  
@@ -67,7 +61,7 @@
 - **[Postdoctoral Research Associate](https://www.higheredjobs.com/details.cfm?JobCode=179624528)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (130)
+## ★★☆☆☆ Other Locations (126)
 
 - **[ASSISTANT PROFESSOR PSYCHOLOGY (Tenure-Track)](https://www.higheredjobs.com/details.cfm?JobCode=179622105)**  
   📍 Unknown | 🔗 HigherEdJobs
@@ -159,7 +153,7 @@
 - **[Assistant Professor, Academic Clinician, Feeding Center-CHOP](https://www.higheredjobs.com/details.cfm?JobCode=179623401)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-*...and 100 more positions*
+*...and 96 more positions*
 
 ---
 
