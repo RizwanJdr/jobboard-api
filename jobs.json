@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T19:25:04.383522+00:00",
-  "count": 140,
+  "updated": "2026-12-09T22:13:31.856170+00:00",
+  "count": 143,
   "jobs": [
     {
       "title": "Adjunct Part Time Lecturer - Department of Applied Psychology - New York campus",
@@ -64,6 +64,14 @@
       "description": "Moody Bible Institute (Chicago, IL)",
       "source": "HigherEdJobs",
       "location": "Chicago",
+      "score": 4
+    },
+    {
+      "title": "Assistant Professor, Psychology",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179628267",
+      "description": "Mount Royal University (Calgary, AB, Canada)",
+      "source": "HigherEdJobs",
+      "location": "Canada",
       "score": 4
     },
     {
@@ -276,8 +284,8 @@
     },
     {
       "title": "Assistant Professor of Psychology",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179631003",
-      "description": "Angelo State University (San Angelo, TX)",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179635767",
+      "description": "Wingate University (Wingate, NC)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -387,14 +395,6 @@
       "score": 2
     },
     {
-      "title": "Assistant Professor, Psychology",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179628343",
-      "description": "University of Houston-Clear Lake (Houston, TX)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
       "title": "Assistant Professor, Religion",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179629267",
       "description": "Mercer University (Macon, GA)",
@@ -414,6 +414,14 @@
       "title": "Assistant Teaching Professor",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179622591",
       "description": "Mississippi State University (Mississippi State, MS)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
+      "title": "Assistant Teaching Professor - Psychology Department",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179636014",
+      "description": "Clark University (Worcester, MA)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -603,6 +611,14 @@
       "score": 2
     },
     {
+      "title": "Evaluator/Applied Behavioral Analysis /Psych",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179635683",
+      "description": "Western Governors University (Salt Lake City, UT)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
       "title": "Faculty Professor and Director of ABIDE",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179631102",
       "description": "Luther Seminary (St. Paul, MN)",
@@ -742,6 +758,14 @@
       "title": "Lecturer of Religion",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179622401",
       "description": "Georgetown College (Georgetown, KY)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
+      "title": "Lecturer- PSYC 301 - Psych Major Profession (Spring 2027)",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179636490",
+      "description": "California State University, San Marcos (San Marcos, CA)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
