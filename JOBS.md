@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-09 22:14 UTC  
-**Total Positions:** 143
+**Last Updated:** 2026-12-10 23:55 UTC  
+**Total Positions:** 142
 
 ---
 
@@ -11,7 +11,7 @@
 |-----------------------|-------|
 | ★★★★☆ | 12 |
 | ★★★☆☆ | 3 |
-| ★★☆☆☆ | 128 |
+| ★★☆☆☆ | 127 |
 
 ---
 
@@ -64,12 +64,15 @@
 - **[Postdoctoral Research Associate](https://www.higheredjobs.com/details.cfm?JobCode=179624528)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (128)
+## ★★☆☆☆ Other Locations (127)
 
 - **[ASSISTANT PROFESSOR PSYCHOLOGY (Tenure-Track)](https://www.higheredjobs.com/details.cfm?JobCode=179622105)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[AY 26/27 Distinguished Professorship in Developmental Science](https://www.higheredjobs.com/details.cfm?JobCode=179613169)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+- **[Adjunct Faculty - Psychological Research](https://www.higheredjobs.com/details.cfm?JobCode=179637277)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Adjunct Lecturer, Applied Behavior Analysis](https://www.higheredjobs.com/details.cfm?JobCode=179620993)**  
@@ -153,10 +156,7 @@
 - **[Assistant Professor, Clinical Educator - Dept. Psychiatry and Behavior](https://www.higheredjobs.com/details.cfm?JobCode=179613108)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor, Clinical Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179629406)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-*...and 98 more positions*
+*...and 97 more positions*
 
 ---
 
