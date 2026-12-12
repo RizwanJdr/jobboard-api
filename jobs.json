@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T00:19:01.574787+00:00",
-  "count": 135,
+  "updated": "2026-12-12T22:58:51.122794+00:00",
+  "count": 134,
   "jobs": [
     {
       "title": "Adjunct Part Time Lecturer - Department of Applied Psychology - New York campus",
@@ -72,6 +72,14 @@
       "description": "Mount Royal University (Calgary, AB, Canada)",
       "source": "HigherEdJobs",
       "location": "Canada",
+      "score": 4
+    },
+    {
+      "title": "Associate Professor, Catholic Studies",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179639965",
+      "description": "University of Chicago (Chicago, IL)",
+      "source": "HigherEdJobs",
+      "location": "Chicago",
       "score": 4
     },
     {
@@ -315,6 +323,14 @@
       "score": 2
     },
     {
+      "title": "Assistant Professor of Psychology (Personality and Individual Differences)",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179639403",
+      "description": "Appalachian State University (Boone, NC)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
       "title": "Assistant Professor of Psychology (Psychology/Human Neuroscience)",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179638408",
       "description": "Syracuse University (Syracuse, NY)",
@@ -347,9 +363,9 @@
       "score": 2
     },
     {
-      "title": "Assistant Professor of Religion",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179614776",
-      "description": "Springfield College (Springfield, MA)",
+      "title": "Assistant Professor of Religious Studies: Philip and Muriel Berman Scholar of Jewish Studies",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179639759",
+      "description": "Lafayette College (Easton, PA)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -358,6 +374,14 @@
       "title": "Assistant Professor – Theology (Fall 2027)",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179627308",
       "description": "Neumann University (Aston, PA)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
+      "title": "Assistant Professor, Academic Clinician, Feeding Center-CHOP",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179623401",
+      "description": "University of Pennsylvania (Philadelphia, PA)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -411,14 +435,6 @@
       "score": 2
     },
     {
-      "title": "Assistant Professor, Religious Studies",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179637206",
-      "description": "Virginia Union University (Richmond, VA)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
       "title": "Assistant Professor-Psychology",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179616147",
       "description": "Bowling Green State University (Bowling Green, OH)",
@@ -438,14 +454,6 @@
       "title": "Assistant Teaching Professor - Psychology Department",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179636014",
       "description": "Clark University (Worcester, MA)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Assistant Teaching Professor in Christian Spirituality and Mysticism",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179615115",
-      "description": "Santa Clara University (Santa Clara, CA)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -603,17 +611,9 @@
       "score": 2
     },
     {
-      "title": "Demonstrator / Lecturer for Scholarship in Psychiatry",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179638106",
-      "description": "Arabian Gulf University (Manama, Bahrain)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Evaluator/Applied Behavioral Analysis /Psych",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179635683",
-      "description": "Western Governors University (Salt Lake City, UT)",
+      "title": "Faculty Position - Open Rank Teaching Track Professor in Contemplative Studies",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179640255",
+      "description": "Emory University (Atlanta, GA)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -704,6 +704,14 @@
       "description": "University of California Berkeley (Berkeley, CA)",
       "source": "HigherEdJobs",
       "location": "Berkeley",
+      "score": 2
+    },
+    {
+      "title": "Lecturer for Scholarship in Psychiatry",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179638106",
+      "description": "Arabian Gulf University (Manama, Bahrain)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
       "score": 2
     },
     {
@@ -963,14 +971,6 @@
       "score": 2
     },
     {
-      "title": "Quarterly Lecturer: Religious Studies (2026-2027 Pool)",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179615113",
-      "description": "Santa Clara University (Santa Clara, CA)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
       "title": "Renewable Contract Teaching Assistant Professor of Psychology - 531163",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179619610",
       "description": "The University of Alabama (Tuscaloosa, AL)",
@@ -1003,25 +1003,17 @@
       "score": 2
     },
     {
+      "title": "Sleep Psychologist - Assistant Professor",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179640188",
+      "description": "Emory University (Atlanta, GA)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
       "title": "Sport Psychology Postdoctoral Fellow - UVA Athletics",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179635153",
       "description": "University of Virginia (Charlottesville, VA)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "TT ASSISTANT PROFESSOR of Psychology & Counseling/ UMKC School of Education, Social Work & Psychological Sciences/ Psychology & Counseling",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179614274",
-      "description": "University of Missouri - Kansas City (Kansas City, MO)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "TT Assistant Professor of Clinical Psychology / Umkc School of Education, Social Work & Psychological Sciences/ Psychology & Counseling",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179614273",
-      "description": "University of Missouri - Kansas City (Kansas City, MO)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2

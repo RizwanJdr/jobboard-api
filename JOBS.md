@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-12 00:19 UTC  
-**Total Positions:** 135
+**Last Updated:** 2026-12-12 22:59 UTC  
+**Total Positions:** 134
 
 ---
 
@@ -9,13 +9,13 @@
 
 | Muslim-Friendly Score | Count |
 |-----------------------|-------|
-| ★★★★☆ | 12 |
+| ★★★★☆ | 13 |
 | ★★★☆☆ | 3 |
-| ★★☆☆☆ | 120 |
+| ★★☆☆☆ | 118 |
 
 ---
 
-## ★★★★☆ Large Muslim Communities (12)
+## ★★★★☆ Large Muslim Communities (13)
 
 - **[Adjunct Part Time Lecturer - Department of Applied Psychology - New Yo](https://www.higheredjobs.com/details.cfm?JobCode=179629665)**  
   📍 New York | 🔗 HigherEdJobs
@@ -44,6 +44,9 @@
 - **[Assistant Professor, Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179628267)**  
   📍 Canada | 🔗 HigherEdJobs
 
+- **[Associate Professor, Catholic Studies](https://www.higheredjobs.com/details.cfm?JobCode=179639965)**  
+  📍 Chicago | 🔗 HigherEdJobs
+
 - **[Instructional Professor of Psychology in MAPSS (Open Rank)](https://www.higheredjobs.com/details.cfm?JobCode=179621176)**  
   📍 Chicago | 🔗 HigherEdJobs
 
@@ -64,7 +67,7 @@
 - **[Postdoctoral Research Associate](https://www.higheredjobs.com/details.cfm?JobCode=179624528)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (120)
+## ★★☆☆☆ Other Locations (118)
 
 - **[ASSISTANT PROFESSOR PSYCHOLOGY (Tenure-Track)](https://www.higheredjobs.com/details.cfm?JobCode=179622105)**  
   📍 Unknown | 🔗 HigherEdJobs
@@ -138,6 +141,9 @@
 - **[Assistant Professor of Psychology (Developmental)](https://www.higheredjobs.com/details.cfm?JobCode=179621158)**  
   📍 Unknown | 🔗 HigherEdJobs
 
+- **[Assistant Professor of Psychology (Personality and Individual Differen](https://www.higheredjobs.com/details.cfm?JobCode=179639403)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
 - **[Assistant Professor of Psychology (Psychology/Human Neuroscience)](https://www.higheredjobs.com/details.cfm?JobCode=179638408)**  
   📍 Unknown | 🔗 HigherEdJobs
 
@@ -150,13 +156,10 @@
 - **[Assistant Professor of Psychology or Human Services (Tenure Track)](https://www.higheredjobs.com/details.cfm?JobCode=179615832)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor of Religion](https://www.higheredjobs.com/details.cfm?JobCode=179614776)**  
+- **[Assistant Professor of Religious Studies: Philip and Muriel Berman Sch](https://www.higheredjobs.com/details.cfm?JobCode=179639759)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor – Theology (Fall 2027)](https://www.higheredjobs.com/details.cfm?JobCode=179627308)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-*...and 90 more positions*
+*...and 88 more positions*
 
 ---
 
