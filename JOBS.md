@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-17 14:05 UTC  
-**Total Positions:** 130
+**Last Updated:** 2026-12-18 13:44 UTC  
+**Total Positions:** 126
 
 ---
 
@@ -11,7 +11,7 @@
 |-----------------------|-------|
 | ★★★★☆ | 14 |
 | ★★★☆☆ | 3 |
-| ★★☆☆☆ | 113 |
+| ★★☆☆☆ | 109 |
 
 ---
 
@@ -70,7 +70,7 @@
 - **[Postdoctoral Research Associate](https://www.higheredjobs.com/details.cfm?JobCode=179624528)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (113)
+## ★★☆☆☆ Other Locations (109)
 
 - **[ASSISTANT PROFESSOR PSYCHOLOGY (Tenure-Track)](https://www.higheredjobs.com/details.cfm?JobCode=179622105)**  
   📍 Unknown | 🔗 HigherEdJobs
@@ -129,9 +129,6 @@
 - **[Assistant Professor of Forensic Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179620533)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor of Jewish Studies and Director of the Arnold Cente](https://www.higheredjobs.com/details.cfm?JobCode=179619298)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
 - **[Assistant Professor of Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179643370)**  
   📍 Unknown | 🔗 HigherEdJobs
 
@@ -162,7 +159,10 @@
 - **[Assistant Professor, Clinical Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179629406)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-*...and 83 more positions*
+- **[Assistant Professor, Doctorate of Counseling Psychology Program](https://www.higheredjobs.com/details.cfm?JobCode=179629771)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+*...and 79 more positions*
 
 ---
 
