@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T13:43:12.006827+00:00",
-  "count": 126,
+  "updated": "2026-12-19T13:01:12.444847+00:00",
+  "count": 120,
   "jobs": [
     {
       "title": "Adjunct Part Time Lecturer - Department of Applied Psychology - New York campus",
@@ -14,6 +14,14 @@
       "title": "Assistant Professor - Psychology (Tenure-Track)",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179629798",
       "description": "City College of New York (New York City, NY)",
+      "source": "HigherEdJobs",
+      "location": "New York",
+      "score": 4
+    },
+    {
+      "title": "Assistant Professor in Minds, Brains, and Machines Center for Data Science and Department of Psychology New York University",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179643761",
+      "description": "New York University (New York, NY)",
       "source": "HigherEdJobs",
       "location": "New York",
       "score": 4
@@ -83,14 +91,6 @@
       "score": 4
     },
     {
-      "title": "Instructional Professor of Psychology in MAPSS (Open Rank)",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179621176",
-      "description": "University of Chicago (Chicago, IL)",
-      "source": "HigherEdJobs",
-      "location": "Chicago",
-      "score": 4
-    },
-    {
       "title": "Postdoctoral Associate (Balcetis Lab)",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179639729",
       "description": "New York University (New York, NY)",
@@ -107,12 +107,28 @@
       "score": 4
     },
     {
+      "title": "Postdoctoral Fellow- Psychology Department - PF1113P",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179645471",
+      "description": "University of Alabama at Birmingham (Birmingham, AL)",
+      "source": "HigherEdJobs",
+      "location": "Birmingham",
+      "score": 4
+    },
+    {
       "title": "Professor of Biblical and Systematic Theology",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179632288",
       "description": "Moody Bible Institute (Chicago, IL)",
       "source": "HigherEdJobs",
       "location": "Chicago",
       "score": 4
+    },
+    {
+      "title": "Assistant Professor / Instructor (Full-Time, Non-Tenure Track)",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179646603",
+      "description": "Occidental College (Los Angeles, CA)",
+      "source": "HigherEdJobs",
+      "location": "Los Angeles",
+      "score": 3
     },
     {
       "title": "Assistant Professor Clinical Psychology-Clinical Assessment",
@@ -150,14 +166,6 @@
       "title": "Adjunct Faculty - Psychological Research",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179637277",
       "description": "Adelphi University (Garden City, NY)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Adjunct Lecturer, Applied Behavior Analysis",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179620993",
-      "description": "Regis College (Weston, MA)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -283,33 +291,9 @@
       "score": 2
     },
     {
-      "title": "Assistant Professor of Forensic Psychology",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179620533",
-      "description": "Western Illinois University (Macomb, IL)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
       "title": "Assistant Professor of Psychology",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179643370",
       "description": "The University of Arkansas at Monticello (Monticello, AR)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Assistant Professor of Psychology (Applied)",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179621155",
-      "description": "Metropolitan State University of Denver (Denver, CO)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Assistant Professor of Psychology (Developmental)",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179621158",
-      "description": "Metropolitan State University of Denver (Denver, CO)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -427,6 +411,14 @@
       "score": 2
     },
     {
+      "title": "Assistant Teaching Professor and Graduate Program Director in Industrial-Organizational Psychology",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179645531",
+      "description": "University of Maryland, Baltimore County (Baltimore, MD)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
       "title": "Assistant Teaching Professor, Psychology Department",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179642782",
       "description": "Santa Clara University (Santa Clara, CA)",
@@ -438,14 +430,6 @@
       "title": "Assistant Teaching Professor, Religious and Theological Studies",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179642766",
       "description": "Salve Regina University (Newport, RI)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Assistant or Associate Professor of Psychology (Statistics and Research)",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179620985",
-      "description": "Judson University (Elgin, IL)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -523,25 +507,9 @@
       "score": 2
     },
     {
-      "title": "Clinical Assistant Professor - Psychologist GF1739",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179621527",
-      "description": "Oklahoma State University Center for Health Sciences (Tulsa, OK)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
       "title": "Clinical Assistant Professor- Clinical Professor",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179630060",
       "description": "University of Michigan (Ann Arbor, MI · Hybrid)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Clinical Psychology Postdoctoral Psychology Fellow- GF1738",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179621576",
-      "description": "Oklahoma State University Center for Health Sciences (Tulsa, OK)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -590,6 +558,14 @@
       "title": "Faculty: Assistant Professor of Psychology",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179643897",
       "description": "Concordia University Wisconsin & Ann Arbor (Mequon, WI)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
+      "title": "Full-Time Assistant Professor or Professor of Practice in Applied Behavior Analysis - Remote",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179645836",
+      "description": "National University (Online/Remote, CA)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -747,14 +723,6 @@
       "score": 2
     },
     {
-      "title": "Postdoctoral Fellow in Computational Social Science, Innovation and Cultural Evolution",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179620812",
-      "description": "Harvard University (Cambridge, MA)",
-      "source": "HigherEdJobs",
-      "location": "Cambridge",
-      "score": 2
-    },
-    {
       "title": "Postdoctoral Fellow in Developmental Psychophysiology and Digital Health",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179631011",
       "description": "Indiana University Indianapolis (Indianapolis, IN)",
@@ -899,25 +867,9 @@
       "score": 2
     },
     {
-      "title": "Psychology- Visiting Assistant Professor (Social Psychology)",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179620679",
-      "description": "Colby College (Waterville, ME)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
       "title": "Research Assistant Professor - Psychiatry Behavioral Sciences",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179634345",
       "description": "University of Kansas Medical Center (Kansas City, KS)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Research Associate",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179621140",
-      "description": "Virginia Commonwealth University (Richmond, VA)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2

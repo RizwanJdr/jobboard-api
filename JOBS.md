@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-18 13:44 UTC  
-**Total Positions:** 126
+**Last Updated:** 2026-12-19 13:02 UTC  
+**Total Positions:** 120
 
 ---
 
@@ -9,18 +9,21 @@
 
 | Muslim-Friendly Score | Count |
 |-----------------------|-------|
-| ★★★★☆ | 14 |
-| ★★★☆☆ | 3 |
-| ★★☆☆☆ | 109 |
+| ★★★★☆ | 15 |
+| ★★★☆☆ | 4 |
+| ★★☆☆☆ | 101 |
 
 ---
 
-## ★★★★☆ Large Muslim Communities (14)
+## ★★★★☆ Large Muslim Communities (15)
 
 - **[Adjunct Part Time Lecturer - Department of Applied Psychology - New Yo](https://www.higheredjobs.com/details.cfm?JobCode=179629665)**  
   📍 New York | 🔗 HigherEdJobs
 
 - **[Assistant Professor - Psychology (Tenure-Track)](https://www.higheredjobs.com/details.cfm?JobCode=179629798)**  
+  📍 New York | 🔗 HigherEdJobs
+
+- **[Assistant Professor in Minds, Brains, and Machines Center for Data Sci](https://www.higheredjobs.com/details.cfm?JobCode=179643761)**  
   📍 New York | 🔗 HigherEdJobs
 
 - **[Assistant Professor in Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179628625)**  
@@ -47,19 +50,22 @@
 - **[Associate Professor, Catholic Studies](https://www.higheredjobs.com/details.cfm?JobCode=179639965)**  
   📍 Chicago | 🔗 HigherEdJobs
 
-- **[Instructional Professor of Psychology in MAPSS (Open Rank)](https://www.higheredjobs.com/details.cfm?JobCode=179621176)**  
-  📍 Chicago | 🔗 HigherEdJobs
-
 - **[Postdoctoral Associate (Balcetis Lab)](https://www.higheredjobs.com/details.cfm?JobCode=179639729)**  
   📍 New York | 🔗 HigherEdJobs
 
 - **[Postdoctoral Associate (Muthukrishna Lab) (Collective Brains Project C](https://www.higheredjobs.com/details.cfm?JobCode=179627971)**  
   📍 New York | 🔗 HigherEdJobs
 
+- **[Postdoctoral Fellow- Psychology Department - PF1113P](https://www.higheredjobs.com/details.cfm?JobCode=179645471)**  
+  📍 Birmingham | 🔗 HigherEdJobs
+
 - **[Professor of Biblical and Systematic Theology](https://www.higheredjobs.com/details.cfm?JobCode=179632288)**  
   📍 Chicago | 🔗 HigherEdJobs
 
-## ★★★☆☆ Moderate Communities (3)
+## ★★★☆☆ Moderate Communities (4)
+
+- **[Assistant Professor / Instructor (Full-Time, Non-Tenure Track)](https://www.higheredjobs.com/details.cfm?JobCode=179646603)**  
+  📍 Los Angeles | 🔗 HigherEdJobs
 
 - **[Assistant Professor Clinical Psychology-Clinical Assessment](https://www.higheredjobs.com/details.cfm?JobCode=179628918)**  
   📍 Melbourne | 🔗 HigherEdJobs
@@ -70,15 +76,12 @@
 - **[Postdoctoral Research Associate](https://www.higheredjobs.com/details.cfm?JobCode=179624528)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (109)
+## ★★☆☆☆ Other Locations (101)
 
 - **[ASSISTANT PROFESSOR PSYCHOLOGY (Tenure-Track)](https://www.higheredjobs.com/details.cfm?JobCode=179622105)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Adjunct Faculty - Psychological Research](https://www.higheredjobs.com/details.cfm?JobCode=179637277)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-- **[Adjunct Lecturer, Applied Behavior Analysis](https://www.higheredjobs.com/details.cfm?JobCode=179620993)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Adjunct Professor - Psychology 900116](https://www.higheredjobs.com/details.cfm?JobCode=179625950)**  
@@ -126,16 +129,7 @@
 - **[Assistant Professor of Clinical Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179608997)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor of Forensic Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179620533)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
 - **[Assistant Professor of Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179643370)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-- **[Assistant Professor of Psychology (Applied)](https://www.higheredjobs.com/details.cfm?JobCode=179621155)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-- **[Assistant Professor of Psychology (Developmental)](https://www.higheredjobs.com/details.cfm?JobCode=179621158)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Assistant Professor of Psychology (Personality and Individual Differen](https://www.higheredjobs.com/details.cfm?JobCode=179639403)**  
@@ -162,7 +156,19 @@
 - **[Assistant Professor, Doctorate of Counseling Psychology Program](https://www.higheredjobs.com/details.cfm?JobCode=179629771)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-*...and 79 more positions*
+- **[Assistant Professor, Health Psychology (# JPF10335)](https://www.higheredjobs.com/details.cfm?JobCode=179626008)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+- **[Assistant Professor, Psychological Sciences](https://www.higheredjobs.com/details.cfm?JobCode=179634683)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+- **[Assistant Professor, Religion](https://www.higheredjobs.com/details.cfm?JobCode=179629267)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+- **[Assistant Professor-Christian and Comparative Religious Ethics](https://www.higheredjobs.com/details.cfm?JobCode=179640963)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+*...and 71 more positions*
 
 ---
 
