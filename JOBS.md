@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-20 13:08 UTC  
-**Total Positions:** 111
+**Last Updated:** 2026-12-21 16:47 UTC  
+**Total Positions:** 106
 
 ---
 
@@ -11,7 +11,7 @@
 |-----------------------|-------|
 | ★★★★☆ | 15 |
 | ★★★☆☆ | 4 |
-| ★★☆☆☆ | 92 |
+| ★★☆☆☆ | 87 |
 
 ---
 
@@ -76,7 +76,7 @@
 - **[Postdoctoral Research Associate](https://www.higheredjobs.com/details.cfm?JobCode=179624528)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (92)
+## ★★☆☆☆ Other Locations (87)
 
 - **[Adjunct Faculty - Psychological Research](https://www.higheredjobs.com/details.cfm?JobCode=179637277)**  
   📍 Unknown | 🔗 HigherEdJobs
@@ -123,16 +123,7 @@
 - **[Assistant Professor of Psychology (Psychology/Human Neuroscience)](https://www.higheredjobs.com/details.cfm?JobCode=179638408)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor of Psychology - Biopsychology](https://www.higheredjobs.com/details.cfm?JobCode=179624048)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-- **[Assistant Professor of Psychology - Developmental/Clinical](https://www.higheredjobs.com/details.cfm?JobCode=179624047)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
 - **[Assistant Professor – Theology (Fall 2027)](https://www.higheredjobs.com/details.cfm?JobCode=179627308)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-- **[Assistant Professor, Academic Clinician, Feeding Center-CHOP](https://www.higheredjobs.com/details.cfm?JobCode=179623401)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Assistant Professor, Clinical Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179629406)**  
@@ -168,7 +159,16 @@
 - **[Assistant/Associate /Professor in Psychiatry](https://www.higheredjobs.com/details.cfm?JobCode=179638105)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-*...and 62 more positions*
+- **[Assistant/Associate Professor in Comparative Religion and Islamic Stud](https://www.higheredjobs.com/details.cfm?JobCode=179627410)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+- **[Assistant/Associate Professor in Forensic Psychology (Savannah)](https://www.higheredjobs.com/details.cfm?JobCode=179643242)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+- **[Assistant/Associate Professor in Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179627459)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+*...and 57 more positions*
 
 ---
 
