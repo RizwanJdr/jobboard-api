@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-21 16:47 UTC  
-**Total Positions:** 106
+**Last Updated:** 2026-12-22 14:53 UTC  
+**Total Positions:** 111
 
 ---
 
@@ -11,13 +11,16 @@
 |-----------------------|-------|
 | ★★★★☆ | 15 |
 | ★★★☆☆ | 4 |
-| ★★☆☆☆ | 87 |
+| ★★☆☆☆ | 92 |
 
 ---
 
 ## ★★★★☆ Large Muslim Communities (15)
 
 - **[Adjunct Part Time Lecturer - Department of Applied Psychology - New Yo](https://www.higheredjobs.com/details.cfm?JobCode=179629665)**  
+  📍 New York | 🔗 HigherEdJobs
+
+- **[Adjunct Part-Time Lecturer - Philosophy and Religion, New York, NY](https://www.higheredjobs.com/details.cfm?JobCode=179647606)**  
   📍 New York | 🔗 HigherEdJobs
 
 - **[Assistant Professor - Psychology (Tenure-Track)](https://www.higheredjobs.com/details.cfm?JobCode=179629798)**  
@@ -39,9 +42,6 @@
   📍 Chicago | 🔗 HigherEdJobs
 
 - **[Assistant Professor of Pastoral Studies and Preaching](https://www.higheredjobs.com/details.cfm?JobCode=179632266)**  
-  📍 Chicago | 🔗 HigherEdJobs
-
-- **[Assistant Professor of Theology](https://www.higheredjobs.com/details.cfm?JobCode=179632268)**  
   📍 Chicago | 🔗 HigherEdJobs
 
 - **[Assistant Professor, Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179628267)**  
@@ -70,13 +70,13 @@
 - **[Assistant Professor Clinical Psychology-Clinical Assessment](https://www.higheredjobs.com/details.cfm?JobCode=179628918)**  
   📍 Melbourne | 🔗 HigherEdJobs
 
-- **[Associate Professor/Professor and Director, Northeastern University Bi](https://www.higheredjobs.com/details.cfm?JobCode=179624523)**  
+- **[Assistant Teaching Professor, Behavioral Neuroscience/Biological Psych](https://www.higheredjobs.com/details.cfm?JobCode=179647604)**  
   📍 Boston | 🔗 HigherEdJobs
 
-- **[Postdoctoral Research Associate](https://www.higheredjobs.com/details.cfm?JobCode=179624528)**  
+- **[Postdoctoral Research Associate, Metrik Lab](https://www.higheredjobs.com/details.cfm?JobCode=179647603)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (87)
+## ★★☆☆☆ Other Locations (92)
 
 - **[Adjunct Faculty - Psychological Research](https://www.higheredjobs.com/details.cfm?JobCode=179637277)**  
   📍 Unknown | 🔗 HigherEdJobs
@@ -96,7 +96,7 @@
 - **[Assistant Professor - Child & Adolescent Psychiatry (# 377289)](https://www.higheredjobs.com/details.cfm?JobCode=179626501)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor - Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179630878)**  
+- **[Assistant Professor - Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179647061)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Assistant Professor - Psychology (Multiple Positions)](https://www.higheredjobs.com/details.cfm?JobCode=179631069)**  
@@ -117,10 +117,16 @@
 - **[Assistant Professor of Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179643370)**  
   📍 Unknown | 🔗 HigherEdJobs
 
+- **[Assistant Professor of Psychology (1517)](https://www.higheredjobs.com/details.cfm?JobCode=179647763)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
 - **[Assistant Professor of Psychology (Personality and Individual Differen](https://www.higheredjobs.com/details.cfm?JobCode=179639403)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Assistant Professor of Psychology (Psychology/Human Neuroscience)](https://www.higheredjobs.com/details.cfm?JobCode=179638408)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+- **[Assistant Professor of Theology](https://www.higheredjobs.com/details.cfm?JobCode=179647807)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Assistant Professor – Theology (Fall 2027)](https://www.higheredjobs.com/details.cfm?JobCode=179627308)**  
@@ -162,13 +168,7 @@
 - **[Assistant/Associate Professor in Comparative Religion and Islamic Stud](https://www.higheredjobs.com/details.cfm?JobCode=179627410)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant/Associate Professor in Forensic Psychology (Savannah)](https://www.higheredjobs.com/details.cfm?JobCode=179643242)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-- **[Assistant/Associate Professor in Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179627459)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-*...and 57 more positions*
+*...and 62 more positions*
 
 ---
 

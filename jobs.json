@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-21T16:44:47.826687+00:00",
-  "count": 106,
+  "updated": "2026-12-22T14:52:20.905226+00:00",
+  "count": 111,
   "jobs": [
     {
       "title": "Adjunct Part Time Lecturer - Department of Applied Psychology - New York campus",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179629665",
+      "description": "Northeastern University (New York City, NY)",
+      "source": "HigherEdJobs",
+      "location": "New York",
+      "score": 4
+    },
+    {
+      "title": "Adjunct Part-Time Lecturer - Philosophy and Religion, New York, NY",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179647606",
       "description": "Northeastern University (New York City, NY)",
       "source": "HigherEdJobs",
       "location": "New York",
@@ -61,14 +69,6 @@
     {
       "title": "Assistant Professor of Pastoral Studies and Preaching",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179632266",
-      "description": "Moody Bible Institute (Chicago, IL)",
-      "source": "HigherEdJobs",
-      "location": "Chicago",
-      "score": 4
-    },
-    {
-      "title": "Assistant Professor of Theology",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179632268",
       "description": "Moody Bible Institute (Chicago, IL)",
       "source": "HigherEdJobs",
       "location": "Chicago",
@@ -139,16 +139,16 @@
       "score": 3
     },
     {
-      "title": "Associate Professor/Professor and Director, Northeastern University Biomedical Imaging Center",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179624523",
+      "title": "Assistant Teaching Professor, Behavioral Neuroscience/Biological Psychology",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179647604",
       "description": "Northeastern University (Boston, MA)",
       "source": "HigherEdJobs",
       "location": "Boston",
       "score": 3
     },
     {
-      "title": "Postdoctoral Research Associate",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179624528",
+      "title": "Postdoctoral Research Associate, Metrik Lab",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179647603",
       "description": "Northeastern University (Boston, MA)",
       "source": "HigherEdJobs",
       "location": "Boston",
@@ -204,8 +204,8 @@
     },
     {
       "title": "Assistant Professor - Psychology",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179630878",
-      "description": "Boise State University (Boise, ID)",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179647061",
+      "description": "University of Wisconsin - La Crosse (La Crosse, WI)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -259,6 +259,14 @@
       "score": 2
     },
     {
+      "title": "Assistant Professor of Psychology (1517)",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179647763",
+      "description": "East Tennessee State University (Johnson City, TN)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
       "title": "Assistant Professor of Psychology (Personality and Individual Differences)",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179639403",
       "description": "Appalachian State University (Boone, NC)",
@@ -270,6 +278,14 @@
       "title": "Assistant Professor of Psychology (Psychology/Human Neuroscience)",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179638408",
       "description": "Syracuse University (Syracuse, NY)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
+      "title": "Assistant Professor of Theology",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179647807",
+      "description": "Marian University (Indianapolis, IN)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -395,6 +411,14 @@
       "score": 2
     },
     {
+      "title": "Assistant/Associate Professor of Psychology",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179647160",
+      "description": "University of Alaska Anchorage (Kenai, AK)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
       "title": "Assistant/Associate Professor – Clinical Psychology (Fall 2027)",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179617093",
       "description": "Neumann University (Aston, PA)",
@@ -419,6 +443,14 @@
       "score": 2
     },
     {
+      "title": "Associate or Full Professor & Head of the Department of Health Service Psychology",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179647961",
+      "description": "Mississippi State University - Meridian (Meridian, MS)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
       "title": "Clinical Assistant - Clinical Professor",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179630058",
       "description": "University of Michigan (Ann Arbor, MI · Hybrid)",
@@ -435,6 +467,14 @@
       "score": 2
     },
     {
+      "title": "Clinical/Counseling, Assistant Professor of Psychology",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179646836",
+      "description": "Saint Martin's University (Lacey, WA)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
       "title": "Clinical/Professional Assistant Professor",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179629939",
       "description": "Purdue University (West Lafayette, IN)",
@@ -446,14 +486,6 @@
       "title": "Cognitive Psychology, Assistant Professor -Tenure-Track",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179629922",
       "description": "Rutgers, The State University of New Jersey (New Brunswick, NJ)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Evaluator/Applied Behavioral Analysis /Psych",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179635683",
-      "description": "Western Governors University (Salt Lake City, UT)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -579,9 +611,9 @@
       "score": 2
     },
     {
-      "title": "Lecturer of Psychology",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179624165",
-      "description": "University of North Texas System (Denton, TX)",
+      "title": "Lecturer in Counseling Psychology",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179647984",
+      "description": "The University of Alabama in Huntsville (Huntsville, AL)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -691,6 +723,14 @@
       "score": 2
     },
     {
+      "title": "Postdoctoral Research Associate in Philosophy and Religion",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179647385",
+      "description": "Princeton University (Princeton, NJ)",
+      "source": "HigherEdJobs",
+      "location": "Princeton",
+      "score": 2
+    },
+    {
       "title": "Postdoctoral Research Fellow: Stochastic Processes for Suicide Prevention",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179640019",
       "description": "Wellesley College (Wellesley, MA · Hybrid)",
@@ -747,14 +787,6 @@
       "score": 2
     },
     {
-      "title": "Psych Adjunct Instructor/Adjunct Assistant Professor",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179624542",
-      "description": "St. John&#x27;s University (Jamaica, NY)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
       "title": "Psychological Science Lecturer",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179629271",
       "description": "South Texas College (McAllen, TX)",
@@ -772,7 +804,7 @@
     },
     {
       "title": "STAR Lab Postdoctoral Fellow",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179647472",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179647861",
       "description": "Harvard University (Cambridge, MA)",
       "source": "HigherEdJobs",
       "location": "Cambridge",
@@ -819,9 +851,17 @@
       "score": 2
     },
     {
+      "title": "Theology - Teaching Professor Director of Marten Program for Homiletics",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179648281",
+      "description": "University of Notre Dame (Notre Dame, IN)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
       "title": "Visiting Assistant Professor",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179624949",
-      "description": "University of Mary Washington (Fredericksburg, VA)",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179647865",
+      "description": "University of Colorado Colorado Springs (Colorado Springs, CO)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
