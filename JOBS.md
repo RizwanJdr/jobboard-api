@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-22 14:53 UTC  
-**Total Positions:** 111
+**Last Updated:** 2026-12-23 14:44 UTC  
+**Total Positions:** 117
 
 ---
 
@@ -9,13 +9,13 @@
 
 | Muslim-Friendly Score | Count |
 |-----------------------|-------|
-| ★★★★☆ | 15 |
+| ★★★★☆ | 14 |
 | ★★★☆☆ | 4 |
-| ★★☆☆☆ | 92 |
+| ★★☆☆☆ | 99 |
 
 ---
 
-## ★★★★☆ Large Muslim Communities (15)
+## ★★★★☆ Large Muslim Communities (14)
 
 - **[Adjunct Part Time Lecturer - Department of Applied Psychology - New Yo](https://www.higheredjobs.com/details.cfm?JobCode=179629665)**  
   📍 New York | 🔗 HigherEdJobs
@@ -43,9 +43,6 @@
 
 - **[Assistant Professor of Pastoral Studies and Preaching](https://www.higheredjobs.com/details.cfm?JobCode=179632266)**  
   📍 Chicago | 🔗 HigherEdJobs
-
-- **[Assistant Professor, Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179628267)**  
-  📍 Canada | 🔗 HigherEdJobs
 
 - **[Associate Professor, Catholic Studies](https://www.higheredjobs.com/details.cfm?JobCode=179639965)**  
   📍 Chicago | 🔗 HigherEdJobs
@@ -76,7 +73,10 @@
 - **[Postdoctoral Research Associate, Metrik Lab](https://www.higheredjobs.com/details.cfm?JobCode=179647603)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (92)
+## ★★☆☆☆ Other Locations (99)
+
+- **[*Professor of Psychology (Rising Scholars)](https://www.higheredjobs.com/details.cfm?JobCode=179648609)**  
+  📍 Unknown | 🔗 HigherEdJobs
 
 - **[Adjunct Faculty - Psychological Research](https://www.higheredjobs.com/details.cfm?JobCode=179637277)**  
   📍 Unknown | 🔗 HigherEdJobs
@@ -114,6 +114,9 @@
 - **[Assistant Professor of Behavioral Health](https://www.higheredjobs.com/details.cfm?JobCode=179625654)**  
   📍 Unknown | 🔗 HigherEdJobs
 
+- **[Assistant Professor of Developmental Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179648228)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
 - **[Assistant Professor of Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179643370)**  
   📍 Unknown | 🔗 HigherEdJobs
 
@@ -126,7 +129,13 @@
 - **[Assistant Professor of Psychology (Psychology/Human Neuroscience)](https://www.higheredjobs.com/details.cfm?JobCode=179638408)**  
   📍 Unknown | 🔗 HigherEdJobs
 
+- **[Assistant Professor of Psychology - State University Faculty](https://www.higheredjobs.com/details.cfm?JobCode=179649050)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
 - **[Assistant Professor of Theology](https://www.higheredjobs.com/details.cfm?JobCode=179647807)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+- **[Assistant Professor on the Academic Clinician Track at the Center for ](https://www.higheredjobs.com/details.cfm?JobCode=179648944)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Assistant Professor – Theology (Fall 2027)](https://www.higheredjobs.com/details.cfm?JobCode=179627308)**  
@@ -144,31 +153,19 @@
 - **[Assistant Professor, Psychological Sciences](https://www.higheredjobs.com/details.cfm?JobCode=179634683)**  
   📍 Unknown | 🔗 HigherEdJobs
 
+- **[Assistant Professor, Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179646730)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
 - **[Assistant Professor, Religion](https://www.higheredjobs.com/details.cfm?JobCode=179629267)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+- **[Assistant Professor- Academic Clinician, Pediatric Behavioral Health (](https://www.higheredjobs.com/details.cfm?JobCode=179648905)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Assistant Professor-Christian and Comparative Religious Ethics](https://www.higheredjobs.com/details.cfm?JobCode=179640963)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Teaching Professor - Psychology Department](https://www.higheredjobs.com/details.cfm?JobCode=179636014)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-- **[Assistant Teaching Professor and Graduate Program Director in Industri](https://www.higheredjobs.com/details.cfm?JobCode=179645531)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-- **[Assistant Teaching Professor, Psychology Department](https://www.higheredjobs.com/details.cfm?JobCode=179642782)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-- **[Assistant Teaching Professor, Religious and Theological Studies](https://www.higheredjobs.com/details.cfm?JobCode=179642766)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-- **[Assistant/Associate /Professor in Psychiatry](https://www.higheredjobs.com/details.cfm?JobCode=179638105)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-- **[Assistant/Associate Professor in Comparative Religion and Islamic Stud](https://www.higheredjobs.com/details.cfm?JobCode=179627410)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-*...and 62 more positions*
+*...and 69 more positions*
 
 ---
 
