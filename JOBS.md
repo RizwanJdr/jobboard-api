@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-25 14:38 UTC  
-**Total Positions:** 112
+**Last Updated:** 2026-12-26 14:03 UTC  
+**Total Positions:** 107
 
 ---
 
@@ -11,7 +11,7 @@
 |-----------------------|-------|
 | ★★★★☆ | 14 |
 | ★★★☆☆ | 4 |
-| ★★☆☆☆ | 94 |
+| ★★☆☆☆ | 89 |
 
 ---
 
@@ -73,7 +73,7 @@
 - **[Postdoctoral Research Associate, Metrik Lab](https://www.higheredjobs.com/details.cfm?JobCode=179647603)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (94)
+## ★★☆☆☆ Other Locations (89)
 
 - **[*Professor of Psychology (Rising Scholars)](https://www.higheredjobs.com/details.cfm?JobCode=179648609)**  
   📍 Unknown | 🔗 HigherEdJobs
@@ -82,9 +82,6 @@
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Adult Forensic Psychology Postdoctoral Fellow (2437)](https://www.higheredjobs.com/details.cfm?JobCode=179638227)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-- **[Assistant Professor](https://www.higheredjobs.com/details.cfm?JobCode=179627848)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Assistant Professor (Tenure Track)](https://www.higheredjobs.com/details.cfm?JobCode=179628471)**  
@@ -135,9 +132,6 @@
 - **[Assistant Professor on the Academic Clinician Track at the Center for ](https://www.higheredjobs.com/details.cfm?JobCode=179648944)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor – Theology (Fall 2027)](https://www.higheredjobs.com/details.cfm?JobCode=179627308)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
 - **[Assistant Professor, Clinical Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179629406)**  
   📍 Unknown | 🔗 HigherEdJobs
 
@@ -165,7 +159,13 @@
 - **[Assistant Teaching Professor - Psychology Department](https://www.higheredjobs.com/details.cfm?JobCode=179636014)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-*...and 64 more positions*
+- **[Assistant Teaching Professor and Graduate Program Director in Industri](https://www.higheredjobs.com/details.cfm?JobCode=179645531)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+- **[Assistant Teaching Professor, Psychology Department](https://www.higheredjobs.com/details.cfm?JobCode=179642782)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+*...and 59 more positions*
 
 ---
 
