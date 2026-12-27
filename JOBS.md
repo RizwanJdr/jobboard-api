@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-26 14:03 UTC  
-**Total Positions:** 107
+**Last Updated:** 2026-12-27 14:20 UTC  
+**Total Positions:** 104
 
 ---
 
@@ -9,13 +9,13 @@
 
 | Muslim-Friendly Score | Count |
 |-----------------------|-------|
-| ★★★★☆ | 14 |
+| ★★★★☆ | 13 |
 | ★★★☆☆ | 4 |
-| ★★☆☆☆ | 89 |
+| ★★☆☆☆ | 87 |
 
 ---
 
-## ★★★★☆ Large Muslim Communities (14)
+## ★★★★☆ Large Muslim Communities (13)
 
 - **[Adjunct Part Time Lecturer - Department of Applied Psychology - New Yo](https://www.higheredjobs.com/details.cfm?JobCode=179629665)**  
   📍 New York | 🔗 HigherEdJobs
@@ -50,9 +50,6 @@
 - **[Postdoctoral Associate (Balcetis Lab)](https://www.higheredjobs.com/details.cfm?JobCode=179639729)**  
   📍 New York | 🔗 HigherEdJobs
 
-- **[Postdoctoral Associate (Muthukrishna Lab) (Collective Brains Project C](https://www.higheredjobs.com/details.cfm?JobCode=179627971)**  
-  📍 New York | 🔗 HigherEdJobs
-
 - **[Postdoctoral Fellow- Psychology Department - PF1113P](https://www.higheredjobs.com/details.cfm?JobCode=179645471)**  
   📍 Birmingham | 🔗 HigherEdJobs
 
@@ -73,7 +70,7 @@
 - **[Postdoctoral Research Associate, Metrik Lab](https://www.higheredjobs.com/details.cfm?JobCode=179647603)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (89)
+## ★★☆☆☆ Other Locations (87)
 
 - **[*Professor of Psychology (Rising Scholars)](https://www.higheredjobs.com/details.cfm?JobCode=179648609)**  
   📍 Unknown | 🔗 HigherEdJobs
@@ -165,7 +162,7 @@
 - **[Assistant Teaching Professor, Psychology Department](https://www.higheredjobs.com/details.cfm?JobCode=179642782)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-*...and 59 more positions*
+*...and 57 more positions*
 
 ---
 
