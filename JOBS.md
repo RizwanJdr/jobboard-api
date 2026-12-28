@@ -1,6 +1,6 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-27 14:20 UTC  
+**Last Updated:** 2026-12-28 17:37 UTC  
 **Total Positions:** 104
 
 ---
