@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-28 17:37 UTC  
-**Total Positions:** 104
+**Last Updated:** 2026-12-30 14:57 UTC  
+**Total Positions:** 107
 
 ---
 
@@ -11,7 +11,7 @@
 |-----------------------|-------|
 | ★★★★☆ | 13 |
 | ★★★☆☆ | 4 |
-| ★★☆☆☆ | 87 |
+| ★★☆☆☆ | 90 |
 
 ---
 
@@ -70,7 +70,7 @@
 - **[Postdoctoral Research Associate, Metrik Lab](https://www.higheredjobs.com/details.cfm?JobCode=179647603)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (87)
+## ★★☆☆☆ Other Locations (90)
 
 - **[*Professor of Psychology (Rising Scholars)](https://www.higheredjobs.com/details.cfm?JobCode=179648609)**  
   📍 Unknown | 🔗 HigherEdJobs
@@ -150,6 +150,9 @@
 - **[Assistant Professor- Academic Clinician, Pediatric Behavioral Health (](https://www.higheredjobs.com/details.cfm?JobCode=179648905)**  
   📍 Unknown | 🔗 HigherEdJobs
 
+- **[Assistant Professor- Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179650875)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
 - **[Assistant Professor-Christian and Comparative Religious Ethics](https://www.higheredjobs.com/details.cfm?JobCode=179640963)**  
   📍 Unknown | 🔗 HigherEdJobs
 
@@ -159,10 +162,7 @@
 - **[Assistant Teaching Professor and Graduate Program Director in Industri](https://www.higheredjobs.com/details.cfm?JobCode=179645531)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Teaching Professor, Psychology Department](https://www.higheredjobs.com/details.cfm?JobCode=179642782)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-*...and 57 more positions*
+*...and 60 more positions*
 
 ---
 
