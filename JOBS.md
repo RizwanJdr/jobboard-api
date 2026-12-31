@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-30 14:57 UTC  
-**Total Positions:** 107
+**Last Updated:** 2026-12-31 15:10 UTC  
+**Total Positions:** 105
 
 ---
 
@@ -11,7 +11,7 @@
 |-----------------------|-------|
 | ★★★★☆ | 13 |
 | ★★★☆☆ | 4 |
-| ★★☆☆☆ | 90 |
+| ★★☆☆☆ | 88 |
 
 ---
 
@@ -70,9 +70,12 @@
 - **[Postdoctoral Research Associate, Metrik Lab](https://www.higheredjobs.com/details.cfm?JobCode=179647603)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (90)
+## ★★☆☆☆ Other Locations (88)
 
 - **[*Professor of Psychology (Rising Scholars)](https://www.higheredjobs.com/details.cfm?JobCode=179648609)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+- **[Academic Scholar - Research Assistant Professor; Department of Psychia](https://www.higheredjobs.com/details.cfm?JobCode=179651655)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Adjunct Faculty - Psychological Research](https://www.higheredjobs.com/details.cfm?JobCode=179637277)**  
@@ -91,9 +94,6 @@
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Assistant Professor in Clinical Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179638332)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-- **[Assistant Professor in Outpatient Psychiatry - AC Track](https://www.higheredjobs.com/details.cfm?JobCode=179640847)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Assistant Professor of Applied Psychology - Tenure Track](https://www.higheredjobs.com/details.cfm?JobCode=179638483)**  
@@ -126,9 +126,6 @@
 - **[Assistant Professor of Theology (Tenure-Track)](https://www.higheredjobs.com/details.cfm?JobCode=179650098)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor on the Academic Clinician Track at the Center for ](https://www.higheredjobs.com/details.cfm?JobCode=179648944)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
 - **[Assistant Professor, Clinical Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179629406)**  
   📍 Unknown | 🔗 HigherEdJobs
 
@@ -147,9 +144,6 @@
 - **[Assistant Professor, Religion](https://www.higheredjobs.com/details.cfm?JobCode=179629267)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-- **[Assistant Professor- Academic Clinician, Pediatric Behavioral Health (](https://www.higheredjobs.com/details.cfm?JobCode=179648905)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
 - **[Assistant Professor- Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179650875)**  
   📍 Unknown | 🔗 HigherEdJobs
 
@@ -162,7 +156,13 @@
 - **[Assistant Teaching Professor and Graduate Program Director in Industri](https://www.higheredjobs.com/details.cfm?JobCode=179645531)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-*...and 60 more positions*
+- **[Assistant Teaching Professor, Psychology Department](https://www.higheredjobs.com/details.cfm?JobCode=179642782)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+- **[Assistant Teaching Professor, Religious and Theological Studies](https://www.higheredjobs.com/details.cfm?JobCode=179642766)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+*...and 58 more positions*
 
 ---
 
