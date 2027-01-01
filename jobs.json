@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T15:09:57.171141+00:00",
-  "count": 105,
+  "updated": "2027-01-01T15:41:13.719942+00:00",
+  "count": 102,
   "jobs": [
     {
       "title": "Adjunct Part Time Lecturer - Department of Applied Psychology - New York campus",
@@ -32,14 +32,6 @@
       "description": "New York University (New York, NY)",
       "source": "HigherEdJobs",
       "location": "New York",
-      "score": 4
-    },
-    {
-      "title": "Assistant Professor in Psychology",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179628625",
-      "description": "Colby-Sawyer College (New London, NH)",
-      "source": "HigherEdJobs",
-      "location": "London",
       "score": 4
     },
     {
@@ -166,14 +158,6 @@
       "title": "Adult Forensic Psychology Postdoctoral Fellow (2437)",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179638227",
       "description": "Tulane University (New Orleans, LA)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
-      "title": "Assistant Professor (Tenure Track)",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179628471",
-      "description": "University of South Alabama (Mobile, AL)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2
@@ -523,14 +507,6 @@
       "score": 2
     },
     {
-      "title": "Human Services Applied Research and Policy Fellow",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179632936",
-      "description": "University of Denver (Denver, CO)",
-      "source": "HigherEdJobs",
-      "location": "Unknown",
-      "score": 2
-    },
-    {
       "title": "Instructor/Assistant Professor of Psychology",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179634571",
       "description": "Charleston Southern University (Charleston, SC)",
@@ -643,14 +619,6 @@
       "score": 2
     },
     {
-      "title": "Postdoctoral Fellow in Psychology",
-      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179637857",
-      "description": "Harvard University (Cambridge, MA)",
-      "source": "HigherEdJobs",
-      "location": "Cambridge",
-      "score": 2
-    },
-    {
       "title": "Postdoctoral Fellow, HBS AI Institute - The AI and Psychology Lab",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179629449",
       "description": "Harvard University (Cambridge, MA)",
@@ -742,6 +710,14 @@
       "title": "Psychological Science Lecturer",
       "url": "https://www.higheredjobs.com/details.cfm?JobCode=179629271",
       "description": "South Texas College (McAllen, TX)",
+      "source": "HigherEdJobs",
+      "location": "Unknown",
+      "score": 2
+    },
+    {
+      "title": "Psychology Faculty (Teaching Specialist or Lecturer) (# 377737)",
+      "url": "https://www.higheredjobs.com/details.cfm?JobCode=179651829",
+      "description": "University of Minnesota (Rochester, MN)",
       "source": "HigherEdJobs",
       "location": "Unknown",
       "score": 2

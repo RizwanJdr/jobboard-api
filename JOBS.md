@@ -1,7 +1,7 @@
 # 🎓 Math PhD Job Listings
 
-**Last Updated:** 2026-12-31 15:10 UTC  
-**Total Positions:** 105
+**Last Updated:** 2027-01-01 15:42 UTC  
+**Total Positions:** 102
 
 ---
 
@@ -9,13 +9,13 @@
 
 | Muslim-Friendly Score | Count |
 |-----------------------|-------|
-| ★★★★☆ | 13 |
+| ★★★★☆ | 12 |
 | ★★★☆☆ | 4 |
-| ★★☆☆☆ | 88 |
+| ★★☆☆☆ | 86 |
 
 ---
 
-## ★★★★☆ Large Muslim Communities (13)
+## ★★★★☆ Large Muslim Communities (12)
 
 - **[Adjunct Part Time Lecturer - Department of Applied Psychology - New Yo](https://www.higheredjobs.com/details.cfm?JobCode=179629665)**  
   📍 New York | 🔗 HigherEdJobs
@@ -28,9 +28,6 @@
 
 - **[Assistant Professor in Minds, Brains, and Machines Center for Data Sci](https://www.higheredjobs.com/details.cfm?JobCode=179643761)**  
   📍 New York | 🔗 HigherEdJobs
-
-- **[Assistant Professor in Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179628625)**  
-  📍 London | 🔗 HigherEdJobs
 
 - **[Assistant Professor of Applied Theology](https://www.higheredjobs.com/details.cfm?JobCode=179632267)**  
   📍 Chicago | 🔗 HigherEdJobs
@@ -70,7 +67,7 @@
 - **[Postdoctoral Research Associate, Metrik Lab](https://www.higheredjobs.com/details.cfm?JobCode=179647603)**  
   📍 Boston | 🔗 HigherEdJobs
 
-## ★★☆☆☆ Other Locations (88)
+## ★★☆☆☆ Other Locations (86)
 
 - **[*Professor of Psychology (Rising Scholars)](https://www.higheredjobs.com/details.cfm?JobCode=179648609)**  
   📍 Unknown | 🔗 HigherEdJobs
@@ -82,9 +79,6 @@
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Adult Forensic Psychology Postdoctoral Fellow (2437)](https://www.higheredjobs.com/details.cfm?JobCode=179638227)**  
-  📍 Unknown | 🔗 HigherEdJobs
-
-- **[Assistant Professor (Tenure Track)](https://www.higheredjobs.com/details.cfm?JobCode=179628471)**  
   📍 Unknown | 🔗 HigherEdJobs
 
 - **[Assistant Professor - Psychology](https://www.higheredjobs.com/details.cfm?JobCode=179647061)**  
@@ -162,7 +156,10 @@
 - **[Assistant Teaching Professor, Religious and Theological Studies](https://www.higheredjobs.com/details.cfm?JobCode=179642766)**  
   📍 Unknown | 🔗 HigherEdJobs
 
-*...and 58 more positions*
+- **[Assistant or Associate Professor (# 377636)](https://www.higheredjobs.com/details.cfm?JobCode=179648469)**  
+  📍 Unknown | 🔗 HigherEdJobs
+
+*...and 56 more positions*
 
 ---
 
